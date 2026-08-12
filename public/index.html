@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#d95b75">
+  <meta name="description" content="DreamWhisk — freshly made cakes, brownies, cheesecakes, dessert jars, cupcakes and waffles.">
+  <title>DreamWhisk — Whisking Your Sweetest Dreams</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/logo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div id="toast" class="toast"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="DreamWhisk home">
+      <img src="/assets/logo.svg" alt="DreamWhisk logo">
+    </a>
+
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <a href="#home" data-view="home" class="active">Home</a>
+      <a href="#menu" data-view="menu">Menu</a>
+      <a href="#about" data-view="about">About</a>
+      <a href="#cart" data-view="cart">Cart <span class="nav-count" id="navCount">0</span></a>
+      <a href="#contact" data-view="contact">Contact</a>
+    </nav>
+
+    <button class="header-cart" id="headerCart" type="button">
+      <span>🛒</span> Cart <b id="headerCount">0</b>
+    </button>
+
+    <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-label="Open menu">☰</button>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#home">Home</a>
+    <a href="#menu">Menu</a>
+    <a href="#about">About</a>
+    <a href="#cart">Cart <span id="mobileCount">0</span></a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <main>
+    <section id="home" class="view hero-view">
+      <div class="hero-glow glow-one"></div>
+      <div class="hero-glow glow-two"></div>
+      <div class="hero-copy">
+        <div class="eyebrow">FRESH • HOMEMADE • MADE WITH LOVE</div>
+        <h1>Whisking Your <em>Sweetest</em> Dreams.</h1>
+        <p>Beautiful cakes, fudgy brownies, creamy cheesecakes and irresistible desserts — prepared fresh for your special moments.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#menu">Explore Desserts <span>→</span></a>
+          <a class="btn secondary" href="https://wa.me/918121326130?text=Hi%20DreamWhisk!%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener">Order on WhatsApp</a>
+        </div>
+        <div class="trust-row">
+          <span>♡ Freshly made</span>
+          <span>✦ Premium ingredients</span>
+          <span>🎁 Custom orders</span>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="cake-card">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1000&q=90" alt="Chocolate cake">
+          <div class="cake-card-info">
+            <div><small>Best Seller</small><strong>Chocolate Truffle Cake</strong></div>
+            <b>₹499</b>
+          </div>
+        </div>
+        <div class="floating-chip chip-one">🍓 Fresh berries</div>
+        <div class="floating-chip chip-two">✨ Made with love</div>
+      </div>
+    </section>
+
+    <section class="view menu-view" id="menu">
+      <div class="section-head">
+        <div>
+          <div class="eyebrow">OUR MENU</div>
+          <h2>Pick Your <em>Sweet</em> Moment</h2>
+          <p>Tap a category and add your favourites straight to the cart.</p>
+        </div>
+        <div class="search-wrap">
+          <span>⌕</span>
+          <input id="searchInput" type="search" placeholder="Search desserts..." aria-label="Search desserts">
+        </div>
+      </div>
+
+      <div class="category-bar" id="categoryBar">
+        <button class="category active" data-category="All">All</button>
+        <button class="category" data-category="Cakes">Cakes</button>
+        <button class="category" data-category="Brownies">Brownies</button>
+        <button class="category" data-category="Cheesecakes">Cheesecakes</button>
+        <button class="category" data-category="Dessert Jars">Dessert Jars</button>
+        <button class="category" data-category="Cupcakes">Cupcakes</button>
+        <button class="category" data-category="Waffles">Waffles</button>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <div class="loading">Loading our sweet menu…</div>
+      </div>
+    </section>
+
+    <section class="view story-view" id="about">
+      <div class="story-image">
+        <img src="https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=1000&q=90" alt="Fresh desserts">
+        <div class="story-badge"><strong>100%</strong><span>Made with love</span></div>
+      </div>
+      <div class="story-copy">
+        <div class="eyebrow">OUR STORY</div>
+        <h2>Small Kitchen.<br><em>Big Sweet Dreams.</em></h2>
+        <p>DreamWhisk is a small dessert business built around one simple idea: every sweet treat should feel special.</p>
+        <p>We prepare desserts in small batches, focusing on freshness, flavour and beautiful presentation — perfect for birthdays, gifts, celebrations or simply satisfying a craving.</p>
+        <div class="story-points">
+          <div><span>✓</span><b>Freshly prepared</b></div>
+          <div><span>✓</span><b>Premium ingredients</b></div>
+          <div><span>✓</span><b>Custom orders</b></div>
+          <div><span>✓</span><b>Hygienic preparation</b></div>
+        </div>
+        <a class="btn primary" href="#menu">See the Menu <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="view cart-view" id="cart">
+      <div class="section-head compact">
+        <div>
+          <div class="eyebrow">YOUR ORDER</div>
+          <h2>Your <em>Sweet Cart</em></h2>
+          <p>Review your treats and place your order.</p>
+        </div>
+      </div>
+
+      <div class="cart-layout">
+        <div class="cart-items" id="cartItems">
+          <div class="empty-cart"><div>🛒</div><h3>Your cart is waiting for something sweet.</h3><p>Add your favourite dessert from the menu.</p><a class="btn primary" href="#menu">Browse Menu</a></div>
+        </div>
+
+        <aside class="checkout-card">
+          <h3>Order Summary</h3>
+          <div class="summary-line"><span>Items</span><b id="summaryItems">0</b></div>
+          <div class="summary-line"><span>Subtotal</span><b>₹<span id="summarySubtotal">0</span></b></div>
+          <div class="summary-line"><span>Delivery</span><b class="muted">Confirm on WhatsApp</b></div>
+          <div class="summary-total"><span>Total</span><b>₹<span id="summaryTotal">0</span></b></div>
+          <button class="btn primary full" id="checkoutBtn" type="button">Place Order <span>→</span></button>
+          <button class="clear-btn" id="clearCartBtn" type="button">Clear cart</button>
+          <div class="secure-note">🔒 Your order details are handled securely.</div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="view contact-view" id="contact">
+      <div class="contact-card-large">
+        <div class="eyebrow">LET'S TALK SWEETS</div>
+        <h2>Make Your <em>Sweet Dream</em> Come True.</h2>
+        <p>For orders, custom cakes, celebrations and enquiries, reach us directly.</p>
+
+        <div class="contact-grid">
+          <a href="tel:+918121326130" class="contact-item">
+            <span class="contact-icon">☎</span>
+            <div><small>Call us</small><strong>+91 8121326130</strong></div>
+          </a>
+          <a href="https://wa.me/918121326130" target="_blank" rel="noopener" class="contact-item">
+            <span class="contact-icon">💬</span>
+            <div><small>WhatsApp</small><strong>Chat with DreamWhisk</strong></div>
+          </a>
+          <a href="mailto:bhargavff079@gmail.com" class="contact-item">
+            <span class="contact-icon">✉</span>
+            <div><small>Email</small><strong>bhargavff079@gmail.com</strong></div>
+          </a>
+          <a href="https://instagram.com/dreamwhisk_" target="_blank" rel="noopener" class="contact-item">
+            <span class="contact-icon">◎</span>
+            <div><small>Instagram</small><strong>@dreamwhisk_</strong></div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="order-modal" id="orderModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card">
+      <button class="modal-close" data-close-modal type="button">×</button>
+      <div class="eyebrow">FINAL STEP</div>
+      <h2>Where should we send your <em>sweet order?</em></h2>
+      <p>Enter your details. We'll save the order and open WhatsApp with the full order summary.</p>
+      <form id="orderForm">
+        <label>Name<input name="name" required placeholder="Your name"></label>
+        <label>Phone<input name="phone" required type="tel" placeholder="10-digit mobile number"></label>
+        <label>Email<input name="email" type="email" placeholder="Optional email"></label>
+        <label>Address / Delivery note<textarea name="address" rows="3" placeholder="Area, landmark or delivery note"></textarea></label>
+        <button class="btn primary full" type="submit">Confirm & Open WhatsApp <span>→</span></button>
+      </form>
+    </div>
+  </div>
+
+  <a class="whatsapp-float" href="https://wa.me/918121326130" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">◔</a>
+
+  <footer>
+    <img src="/assets/logo.svg" alt="DreamWhisk" class="footer-logo">
+    <p>Whisking Your Sweetest Dreams ❤️</p>
+    <div class="footer-links">
+      <a href="#home">Home</a><a href="#menu">Menu</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </div>
+    <small>© 2026 DreamWhisk. Made with love for every sweet moment.</small>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>

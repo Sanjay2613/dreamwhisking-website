@@ -1,0 +1,14 @@
+{
+  "name": "dreamwhisk",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DreamWhisk dessert ordering website with frontend and Express backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 190">
+  <defs>
+    <linearGradient id="pink" x1="0" x2="1">
+      <stop offset="0" stop-color="#d9506d"/>
+      <stop offset="1" stop-color="#f08aa0"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(18 18)">
+    <path d="M65 108c7-38 29-66 63-77 16-5 32-5 48 0" fill="none" stroke="#4b241d" stroke-width="8" stroke-linecap="round"/>
+    <path d="M92 48c-8-23 9-35 26-22 5-22 29-18 31 3 18-11 32 8 20 23" fill="none" stroke="#d95b75" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="61" cy="113" r="13" fill="#d95b75"/>
+    <circle cx="94" cy="121" r="9" fill="#f08aa0"/>
+  </g>
+  <text x="175" y="119" font-family="Georgia, serif" font-size="74" font-style="italic" font-weight="700" fill="url(#pink)">Dream</text>
+  <text x="425" y="119" font-family="Georgia, serif" font-size="74" font-style="italic" font-weight="700" fill="#4b241d">Whisk</text>
+  <text x="181" y="153" font-family="Arial, sans-serif" font-size="13" letter-spacing="5" fill="#7c5c54">WHISKING YOUR SWEETEST DREAMS</text>
+</svg>
